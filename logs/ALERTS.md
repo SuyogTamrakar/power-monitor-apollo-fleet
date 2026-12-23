@@ -1,5 +1,5 @@
 # INA228 Alert Log
-Last updated: 2026-12-23T06:10:10Z
+Last updated: 2026-12-23T06:16:14Z
 Total alerts (all sensors, all time): 10
 Threshold: 5000.0 µA  |  Window: 2 h  |  Cooldown: 30 min
 
